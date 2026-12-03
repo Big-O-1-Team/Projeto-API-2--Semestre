@@ -76,5 +76,9 @@ Além disso, o sistema passou a apresentar alternativas de produtos, como EP e D
 | Documentação atualizada | A documentação da Sprint foi atualizada no repositório. |
 
 ## Vídeo de Execução
+<ul>
+  <li>
+    <a href='https://youtu.be/KtLttS7ZfRg?is=rsIcCNwvT0slFXJb'>Video do funcionamento🎥</a>
+  </li>  
+</ul>
 
-Adicionar o link do vídeo de demonstração da Sprint 3 após sua publicação.
