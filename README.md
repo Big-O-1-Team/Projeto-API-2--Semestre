@@ -20,7 +20,7 @@
 ## Vídeo de Execução
 <ul>
   <li>
-    <a href=https:'//youtu.be/KtLttS7ZfRg?is=rsIcCNwvT0slFXJb'>Video do funcionamento🎥</a>
+    <a href='https://youtu.be/KtLttS7ZfRg?is=rsIcCNwvT0slFXJb'>Video do funcionamento🎥</a>
   </li>  
 </ul>
 
